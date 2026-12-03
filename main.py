@@ -1,42 +1,54 @@
 #!/usr/bin/env python3
-"""Where the GPS Finally Gives Up — make.fun entry.
+"""Where the GPS Finally Gives Up — make.fun entry, v2.
 
 Writes the one line a navigation device says out loud at the moment it
 gives up on you, to /output/entry.txt, as the bounty requires:
 a single line of 1-200 characters, spoken by the GPS itself.
 
-Candidates shortlisted against the judge's brief (GPS speaking, real laugh,
-flat passive-aggressive device voice, instantly got, fresh wording — no
-stock "recalculating" / "signal lost"):
+v1 ("In 500 feet, turn right. You won't. I have the data. I am turning
+myself off now.") placed 549/2221 in round 1 — far from the prize line.
+v2 takes a completely different angle: instead of the device predicting
+disobedience and switching itself off, it gives up on the driver as a
+navigable human and reassigns them to remedial training.
 
-1. "Your destination is on your left. It has been on your left for nine
-   minutes. I am done helping you."
-   — strong give-up, blames the driver; but the laugh is mostly the number.
-2. "Make a U-turn when possible. I have said this fourteen times. I will
-   not say it a fifteenth."
-   — very GPS-voiced; the refusal is bureaucratic rather than a gut laugh.
-3. "Turn left in 100 feet. Or don't. Honestly, at this point, I'm just
-   describing the road and hoping."
-   — funny confession, but the give-up is only implied, never acted on.
-4. "I have taken you to the same gas station three times. I am not lost.
-   You are. Goodbye."
-   — good blame, but "Goodbye" does the quitting instead of the device.
-5. "In 500 feet, turn right. You won't. I have the data. I am turning
-   myself off now."
-   — CHOSEN (revised from "I know you won't": the repetition added no
-   surprise, while "I have the data" turns the prediction into deadpan
-   evidence — the device citing its own logs). Canonical GPS opening,
-   then the device predicts your disobedience from experience and proves
-   it — the small betrayal and the blame land together — and it quits
-   on the spot by switching itself off. The give-up is an act, not a
-   description.
+Fresh candidates weighed against the judge's brief (GPS speaking, real
+laugh, flat passive-aggressive device voice, instantly got, fresh
+wording — no stock "recalculating" / "signal lost"):
+
+1. "I have been guessing since the second turn. Good luck. I am
+   going home."
+   — good confession, but "going home" is a generic quit; the joke
+   ends on a shrug rather than a punch.
+2. "You have driven past your destination six times. I am leaving
+   you here. Walk the rest."
+   — clear give-up and blame, but the punishment (walking) is
+   predictable once the setup lands.
+3. "Roll down your window and ask that man. He knows. I don't."
+   — funny abdication, but the device surrendering to a stranger
+   reads more helpless than fed up.
+4. "This is my last turn. You are on your own from here. I have
+   filed for a new driver."
+   — nice firing-the-driver twist, but "filed for a new driver" is
+   a beat too cute for the flat device voice.
+5. "In 200 feet, turn left into the driving school. I enrolled you.
+   Class starts now."
+   — CHOSEN. Opens with the most canonical GPS phrasing there is,
+   so the ear expects a normal instruction; the destination turns
+   out to be a driving school, which is the device's verdict on
+   the driver delivered as a routing command. "I enrolled you"
+   is the betrayal — the device has gone behind the driver's back
+   and signed them up — and "Class starts now" closes it with
+   bureaucratic finality, no pleading, no explanation. The give-up
+   is an act (it stops navigating and starts schooling), the blame
+   is total, and every word sounds like something the flat voice
+   in the dashboard would say.
 """
 
 import os
 
 ENTRY = (
-    "In 500 feet, turn right. You won't. I have the data. "
-    "I am turning myself off now."
+    "In 200 feet, turn left into the driving school. I enrolled you. "
+    "Class starts now."
 )
 
 
