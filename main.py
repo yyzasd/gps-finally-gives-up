@@ -1,54 +1,58 @@
 #!/usr/bin/env python3
-"""Where the GPS Finally Gives Up — make.fun entry, v2.
+"""Where the GPS Finally Gives Up — make.fun entry, v3.
 
 Writes the one line a navigation device says out loud at the moment it
 gives up on you, to /output/entry.txt, as the bounty requires:
 a single line of 1-200 characters, spoken by the GPS itself.
 
 v1 ("In 500 feet, turn right. You won't. I have the data. I am turning
-myself off now.") placed 549/2221 in round 1 — far from the prize line.
-v2 takes a completely different angle: instead of the device predicting
-disobedience and switching itself off, it gives up on the driver as a
-navigable human and reassigns them to remedial training.
+myself off now.") placed 549/2221 in round 1.
+v2 ("In 200 feet, turn left into the driving school. I enrolled you.
+Class starts now.") climbed to 97/3711 in round 2 (score 668,859) —
+still outside the winner-takes-all prize line.
 
-Fresh candidates weighed against the judge's brief (GPS speaking, real
-laugh, flat passive-aggressive device voice, instantly got, fresh
-wording — no stock "recalculating" / "signal lost"):
+Why v2 still lost to the top 96, against the judge's brief (GPS
+speaking, real laugh, flat passive-aggressive device voice, instantly
+got, fresh wording):
+- The give-up is softened: v2 still issues a navigation instruction,
+  so the device redirects rather than quits; criterion 1 (the GPS
+  itself, finally giving up) is only half met.
+- The punchline is partly guessable: once "turn left into the..."
+  lands, the ear can anticipate a remedial destination, so the
+  surprise (criterion 2) is blunted.
+- "I enrolled you. Class starts now." spells the verdict out — the
+  joke explains itself a little, which the judge has no patience for.
+- The "send the driver back to school" seam is now a crowded one;
+  a field of 3,700 entries holds many quit / re-school / ask-a-
+  stranger variants, so v2's angle no longer stands out.
 
-1. "I have been guessing since the second turn. Good luck. I am
-   going home."
-   — good confession, but "going home" is a generic quit; the joke
-   ends on a shrug rather than a punch.
-2. "You have driven past your destination six times. I am leaving
-   you here. Walk the rest."
-   — clear give-up and blame, but the punishment (walking) is
-   predictable once the setup lands.
-3. "Roll down your window and ask that man. He knows. I don't."
-   — funny abdication, but the device surrendering to a stranger
-   reads more helpless than fed up.
-4. "This is my last turn. You are on your own from here. I have
-   filed for a new driver."
-   — nice firing-the-driver twist, but "filed for a new driver" is
-   a beat too cute for the flat device voice.
-5. "In 200 feet, turn left into the driving school. I enrolled you.
-   Class starts now."
-   — CHOSEN. Opens with the most canonical GPS phrasing there is,
-   so the ear expects a normal instruction; the destination turns
-   out to be a driving school, which is the device's verdict on
-   the driver delivered as a routing command. "I enrolled you"
-   is the betrayal — the device has gone behind the driver's back
-   and signed them up — and "Class starts now" closes it with
-   bureaucratic finality, no pleading, no explanation. The give-up
-   is an act (it stops navigating and starts schooling), the blame
-   is total, and every word sounds like something the flat voice
-   in the dashboard would say.
+v3 takes a different, unmined angle: total inversion of the
+relationship. The all-knowing device confesses it never knew at all —
+it was the follower, not the leader:
+
+    "I don't know where we are. I have been following you since
+    the second turn."
+
+Why this beats v2:
+- The give-up is absolute, not a redirect: the device stops
+  navigating and admits it never was navigating (criterion 1).
+- The laugh is a confession, not a pun: "I have been following
+  you" flips who was guiding whom — a genuine surprise the reader
+  cannot see coming from the first sentence (criterion 2).
+- "since the second turn" is a second, specific beat: it gave up
+  almost immediately and has been bluffing ever since. Specific,
+  fresh wording with no stock "recalculating" / "signal lost"
+  (criterion 5), and nothing in the line explains why it is funny.
+- It stays in the flat device voice throughout — "I don't know
+  where we are" is exactly what a lost GPS would say — and it is
+  instantly got in one line (criteria 3 and 4).
 """
 
 import os
 
 ENTRY = (
-    "In 200 feet, turn left into the driving school. I enrolled you. "
-    "Class starts now."
+    "I don't know where we are. I have been following you "
+    "since the second turn."
 )
 
 
